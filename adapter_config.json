@@ -1,0 +1,22 @@
+{
+  "base_model_name_or_path": "/root/autodl-tmp/chatglm3-moelora-new/chatglm3-6b",
+  "bias": "none",
+  "expert_num": 8,
+  "fan_in_fan_out": false,
+  "inference_mode": true,
+  "init_lora_weights": true,
+  "lora_alpha": 32.0,
+  "lora_dropout": 0.1,
+  "modules_to_save": null,
+  "peft_type": "MMOELORAS",
+  "r": 16,
+  "target_modules": [
+    "query_key_value",
+    "dense",
+    "dense_h_to_4h",
+    "dense_4h_to_h"
+  ],
+  "task_embedding_dim": 64,
+  "task_num": 4,
+  "task_type": "CAUSAL_LMS"
+}

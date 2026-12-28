@@ -1,0 +1,97 @@
+{
+  "pred_file": "/root/autodl-tmp/tacl_full_20261223_085723/predict_20261228_095619/test_predictions.json",
+  "truth_file": "/root/autodl-tmp/chatglm3-moelora-new/datasets/test_all4true_tasks.json",
+  "samples": 14988,
+  "tasks": {
+    "hate-detection": {
+      "samples": 3912,
+      "metrics": {
+        "任务信息": {
+          "任务类型": "hate-detection（仇恨检测）",
+          "分类类型": "二分类（0=非仇恨，1=仇恨）",
+          "有效评估样本数": 3912
+        },
+        "仇恨类（标签1）指标": {
+          "Precision（精确率）": 0.7381,
+          "Recall（召回率）": 0.571,
+          "F1-Score": 0.6439
+        },
+        "非仇恨类（标签0）指标": {
+          "Precision（精确率）": 0.8171,
+          "Recall（召回率）": 0.9044,
+          "F1-Score": 0.8586
+        },
+        "综合评估指标": {
+          "Macro-F1": 0.7512
+        }
+      },
+      "status": "evaluated"
+    },
+    "NER": {
+      "samples": 3383,
+      "metrics": {
+        "Micro F1": 0.6179226864506052,
+        "Macro F1": 0.7185017960478803
+      },
+      "status": "evaluated"
+    },
+    "stance-detection": {
+      "samples": 2157,
+      "metrics": {
+        "bernie": 0.7781,
+        "trump": 0.8889,
+        "biden": 0.8661,
+        "Fmacro": 0.8444
+      },
+      "status": "evaluated"
+    },
+    "topic_classification": {
+      "samples": 5536,
+      "metrics": {
+        "Category F1 Scores": {
+          "arts_&_culture": 0.40958605664488024,
+          "business_&_entrepreneurs": 0.5685884691848906,
+          "celebrity_&_pop_culture": 0.5236363636363637,
+          "diaries_&_daily_life": 0.45454545454545453,
+          "family": 0.6158357771260998,
+          "fashion_&_style": 0.7317073170731708,
+          "film_tv_&_video": 0.6811308349769888,
+          "fitness_&_health": 0.5308924485125858,
+          "food_&_dining": 0.7705627705627707,
+          "gaming": 0.6795580110497238,
+          "learning_&_educational": 0.4462809917355372,
+          "music": 0.8764643237486687,
+          "news_&_social_concern": 0.8452380952380952,
+          "other_hobbies": 0.3166332665330661,
+          "relationships": 0.47311827956989244,
+          "science_&_technology": 0.5483234714003945,
+          "sports": 0.9525745257452575,
+          "travel_&_adventure": 0.5308641975308642,
+          "youth_&_student_life": 0.4354838709677419
+        },
+        "Macro Precision": 0.6613466076977017,
+        "Macro Recall": 0.5530078789113338,
+        "Macro F1": 0.5995276066201287,
+        "Micro F1": 0.7124278299410975,
+        "Accuracy": 0.4705457173834478,
+        "error_samples": [
+          {
+            "sample_id": "multi_1_1873",
+            "missing_in_true": [],
+            "missing_in_pred": [
+              "real_estate"
+            ]
+          },
+          {
+            "sample_id": "multi_1_4192",
+            "missing_in_true": [
+              ""
+            ],
+            "missing_in_pred": []
+          }
+        ]
+      },
+      "status": "evaluated"
+    }
+  }
+}
